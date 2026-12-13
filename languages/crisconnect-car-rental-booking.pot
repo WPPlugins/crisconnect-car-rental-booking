@@ -1,0 +1,3824 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CrisConnect Car Rental\n"
+"Report-Msgid-Bugs-To: https://crisconnect.pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: drivebook-make-i18n\n"
+
+msgid "%1$d of %2$d steps done"
+msgstr ""
+
+msgid "%1$s %2$s · %3$s (%4$d days)"
+msgstr ""
+
+msgid "%1$s refused the document: %2$s"
+msgstr ""
+
+msgid "%1$s — %2$s"
+msgstr ""
+
+msgid "%d commissions recalculated."
+msgstr ""
+
+msgid "%s is not fully configured yet (Settings › Invoicing)."
+msgstr ""
+
+msgid "%s is not fully configured. Finish it in Settings › Invoicing."
+msgstr ""
+
+msgid "1. Object. The lessor rents the vehicle identified in this contract to the lessee for the period, price and conditions stated herein."
+msgstr ""
+
+msgid "2. Drivers. Only the drivers identified in this contract, holding a valid driving licence, may drive the vehicle."
+msgstr ""
+
+msgid "3. Use. The vehicle must be used with care, in accordance with the Highway Code, and may not be used for paid transport of passengers or goods, races, towing or off-road driving, nor taken abroad without written authorisation."
+msgstr ""
+
+msgid "4. Fuel and mileage. The vehicle must be returned with the same fuel level as at pickup; missing fuel will be charged. Mileage at pickup and return is recorded in this contract."
+msgstr ""
+
+msgid "5. Return. The vehicle must be returned at the agreed date, time and place. Late returns may be charged as additional rental days."
+msgstr ""
+
+msgid "6. Damages and fines. The lessee is responsible for damages caused during the rental, within the limits of the cover purchased, and for traffic fines, tolls and parking charges incurred during the rental period."
+msgstr ""
+
+msgid "7. Deposit. The deposit stated in this contract guarantees the obligations of the lessee and is returned after the vehicle is checked at return."
+msgstr ""
+
+msgid "8. Accidents and theft. Any accident, theft or breakdown must be reported immediately to the lessor and, where applicable, to the authorities."
+msgstr ""
+
+msgid "9. Personal data. Personal data is processed only for the management of this contract and legal obligations, in accordance with the GDPR."
+msgstr ""
+
+msgid "A customer with this email already exists."
+msgstr ""
+
+msgid "A deposit (percentage)"
+msgstr ""
+
+msgid "A fee for a pickup → return pair, also when both are the same place. It replaces the return location's fee for that pair."
+msgstr ""
+
+msgid "A key is set."
+msgstr ""
+
+msgid "A line has 0% VAT. Set the VAT exemption reason in Settings › Invoicing."
+msgstr ""
+
+msgid "A percentage commission cannot exceed 100%."
+msgstr ""
+
+msgid "API access for the partner"
+msgstr ""
+
+msgid "API address"
+msgstr ""
+
+msgid "API key"
+msgstr ""
+
+msgid "Accident"
+msgstr ""
+
+msgid "Account name"
+msgstr ""
+
+msgid "Activate"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Add New Booking"
+msgstr ""
+
+msgid "Add New Category"
+msgstr ""
+
+msgid "Add New Feature"
+msgstr ""
+
+msgid "Add New Vehicle"
+msgstr ""
+
+msgid "Add a pair"
+msgstr ""
+
+msgid "Add calendar › Subscribe from web."
+msgstr ""
+
+msgid "Add coupon"
+msgstr ""
+
+msgid "Add driver"
+msgstr ""
+
+msgid "Add expense"
+msgstr ""
+
+msgid "Add hotels, agencies or guides that send you customers. Each one gets a code and a link, and CrisConnect Car Rental calculates their commission on every booking."
+msgstr ""
+
+msgid "Add line"
+msgstr ""
+
+msgid "Add my first vehicle"
+msgstr ""
+
+msgid "Add photos"
+msgstr ""
+
+msgid "Add team member"
+msgstr ""
+
+msgid "Add the ones you use (e.g. company card). Removing one keeps the expenses already recorded with it."
+msgstr ""
+
+msgid "Add your first vehicle to get started."
+msgstr ""
+
+msgid "Add your first vehicle, or load demo data to explore first."
+msgstr ""
+
+msgid "Add, edit and remove vehicles"
+msgstr ""
+
+msgid "Additional driver"
+msgstr ""
+
+msgid "Additional invoice"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Address (street, postcode, city)"
+msgstr ""
+
+msgid "Adjustment (%)"
+msgstr ""
+
+msgid "Administrator"
+msgstr ""
+
+msgid "Administrators cannot be changed here."
+msgstr ""
+
+msgid "Affiliate / influencer"
+msgstr ""
+
+msgid "Agreed total"
+msgstr ""
+
+msgid "Agreed with the customer without a signature"
+msgstr ""
+
+msgid "Agreed without a signature"
+msgstr ""
+
+msgid "Agreement"
+msgstr ""
+
+msgid "Airport"
+msgstr ""
+
+msgid "All payment methods"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "All types"
+msgstr ""
+
+msgid "All vehicles"
+msgstr ""
+
+msgid "All vehicles are up to date."
+msgstr ""
+
+msgid "Allowed drop-off locations (empty = all)"
+msgstr ""
+
+msgid "Already paid"
+msgstr ""
+
+msgid "Also email the payment link to %s?"
+msgstr ""
+
+msgid "Alternative fares (e.g. Full Insurance). The default one is applied automatically when none is chosen."
+msgstr ""
+
+msgid "Always added to the price (e.g. regional tax, cleaning). The customer cannot remove it."
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Amount charged when booking"
+msgstr ""
+
+msgid "Amount paid"
+msgstr ""
+
+msgid "Amount with VAT"
+msgstr ""
+
+msgid "Amount without VAT"
+msgstr ""
+
+msgid "An active licence gives this site automatic updates and support. Your modules keep working if it lapses."
+msgstr ""
+
+msgid "An invoice for this booking is being issued right now."
+msgstr ""
+
+msgid "Annual service"
+msgstr ""
+
+msgid "Anyone with this address can see customer names and phone numbers. Share it only with your team."
+msgstr ""
+
+msgid "Apply the promotion"
+msgstr ""
+
+msgid "Arrival flight"
+msgstr ""
+
+msgid "Arrival flight number (optional)"
+msgstr ""
+
+msgid "Ask customers to pay online when they book on the website"
+msgstr ""
+
+msgid "Ask the customer to sign (link by email)"
+msgstr ""
+
+msgid "Ask the customer to sign each extension (unticked: recorded as agreed, no new signature)"
+msgstr ""
+
+msgid "Attach PDF"
+msgstr ""
+
+msgid "Authorised drivers"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Automatic issuing"
+msgstr ""
+
+msgid "Availability engine, pricing and bookings are on the way."
+msgstr ""
+
+msgid "Available"
+msgstr ""
+
+msgid "Available now"
+msgstr ""
+
+msgid "Available vehicles"
+msgstr ""
+
+msgid "Average booking value"
+msgstr ""
+
+msgid "Average daily rate"
+msgstr ""
+
+msgid "Average days"
+msgstr ""
+
+msgid "Awaiting cleaning"
+msgstr ""
+
+msgid "Awaiting signature"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back office"
+msgstr ""
+
+msgid "Back to results"
+msgstr ""
+
+msgid "Balance due"
+msgstr ""
+
+msgid "Bank transfer"
+msgstr ""
+
+msgid "Base"
+msgstr ""
+
+msgid "Before"
+msgstr ""
+
+msgid "Being repaired"
+msgstr ""
+
+msgid "Block the vehicle in this period"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "Bodywork"
+msgstr ""
+
+msgid "Book a vehicle"
+msgstr ""
+
+msgid "Book this vehicle"
+msgstr ""
+
+msgid "Booking"
+msgstr ""
+
+msgid "Booking #%1$d · %2$s"
+msgstr ""
+
+msgid "Booking cancelled"
+msgstr ""
+
+msgid "Booking confirmed"
+msgstr ""
+
+msgid "Booking deleted."
+msgstr ""
+
+msgid "Booking form"
+msgstr ""
+
+msgid "Booking no., customer or vehicle…"
+msgstr ""
+
+msgid "Booking not found."
+msgstr ""
+
+msgid "Booking page"
+msgstr ""
+
+msgid "Booking page:"
+msgstr ""
+
+msgid "Booking registered. Taking you to the secure payment page…"
+msgstr ""
+
+msgid "Booking request #%1$d received — %2$s"
+msgstr ""
+
+msgid "Booking request received (always sent, with a copy to you)"
+msgstr ""
+
+msgid "Booking request:"
+msgstr ""
+
+msgid "Booking source"
+msgstr ""
+
+msgid "Booking website key"
+msgstr ""
+
+msgid "Bookings"
+msgstr ""
+
+msgid "Bookings made by customers who open this link in the next 30 days are credited to this partner. The customer can also type the code in the booking form."
+msgstr ""
+
+msgid "Bookings made until (inclusive)"
+msgstr ""
+
+msgid "Bookings picked up in the period (not cancelled). Each booking is split like its invoice: extras with their own VAT, the rental is the rest of the total. Fees marked as such (e.g. regional tax) are kept apart."
+msgstr ""
+
+msgid "Bookings to show"
+msgstr ""
+
+msgid "Both ways"
+msgstr ""
+
+msgid "Brand"
+msgstr ""
+
+msgid "Breakdown"
+msgstr ""
+
+msgid "Button colour"
+msgstr ""
+
+msgid "Buttons and highlights of the booking form on your site. Leave the default to keep the blue."
+msgstr ""
+
+msgid "By country of residence"
+msgstr ""
+
+msgid "By pickup location"
+msgstr ""
+
+msgid "By vehicle type"
+msgstr ""
+
+msgid "CANCELLED"
+msgstr ""
+
+msgid "Calculated automatically"
+msgstr ""
+
+msgid "Calculated on"
+msgstr ""
+
+msgid "Calendar"
+msgstr ""
+
+msgid "Calendar address"
+msgstr ""
+
+msgid "Calendar › File › New Calendar Subscription (on iPhone: Settings › Calendar › Accounts › Add › Other)."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Cancel contract"
+msgstr ""
+
+msgid "Cancel this contract? Its number stays reserved and it cannot be undone."
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Car Rental Driver"
+msgstr ""
+
+msgid "Car Rental Front desk"
+msgstr ""
+
+msgid "Car Rental Manager"
+msgstr ""
+
+msgid "Car Rental Workshop"
+msgstr ""
+
+msgid "Card"
+msgstr ""
+
+msgid "Card (terminal)"
+msgstr ""
+
+msgid "Cash"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Category line (e.g. \"Category E – Economy\")"
+msgstr ""
+
+msgid "Category name is required."
+msgstr ""
+
+msgid "Change page"
+msgstr ""
+
+msgid "Change the return date or the total in the booking first: the extension records that change."
+msgstr ""
+
+msgid "Charge a fee on special dates"
+msgstr ""
+
+msgid "Charge an out-of-hours fee"
+msgstr ""
+
+msgid "Charged to customer"
+msgstr ""
+
+msgid "Charged when the pickup or the return falls on one of these days (e.g. 24/12, 31/12). The days repeat every year. It is added to the location fee. Leave the lists empty to apply it to every location or vehicle."
+msgstr ""
+
+msgid "Charged when the pickup or the return time falls inside this window (it may cross midnight, e.g. 22:00 to 07:00). It is added to the location fee. Leave the lists empty to apply it to every location or vehicle."
+msgstr ""
+
+msgid "Charged when the return location differs from the pickup location."
+msgstr ""
+
+msgid "Checking availability…"
+msgstr ""
+
+msgid "Child seat"
+msgstr ""
+
+msgid "Choose a different vehicle."
+msgstr ""
+
+msgid "Choose an invoicing program."
+msgstr ""
+
+msgid "Choose files"
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Choose logo"
+msgstr ""
+
+msgid "Choose photo"
+msgstr ""
+
+msgid "Choose the company to load its series and payment methods."
+msgstr ""
+
+msgid "Choose the replacement vehicle."
+msgstr ""
+
+msgid "Choose your invoicing program in Settings › Invoicing first."
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "City office"
+msgstr ""
+
+msgid "Cleaning"
+msgstr ""
+
+msgid "Cleaning / washing"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Client secret"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Closed (returned)"
+msgstr ""
+
+msgid "Closes the contract and updates the vehicle mileage. Record any new damage in the booking."
+msgstr ""
+
+msgid "Code applied:"
+msgstr ""
+
+msgid "Code not recognised. You can still send the request."
+msgstr ""
+
+msgid "Codes your customers type when booking to get a discount. Useful for campaigns, partners or returning customers."
+msgstr ""
+
+msgid "Collect"
+msgstr ""
+
+msgid "Collected"
+msgstr ""
+
+msgid "Collected vehicles show as \"Awaiting cleaning\" in Operations until someone marks them as washed. Future bookings are not blocked."
+msgstr ""
+
+msgid "Collection"
+msgstr ""
+
+msgid "Collections done"
+msgstr ""
+
+msgid "Collections today"
+msgstr ""
+
+msgid "Colour"
+msgstr ""
+
+msgid "Coming next"
+msgstr ""
+
+msgid "Coming soon"
+msgstr ""
+
+msgid "Commission"
+msgstr ""
+
+msgid "Commission statement"
+msgstr ""
+
+msgid "Commission type"
+msgstr ""
+
+msgid "Commission value"
+msgstr ""
+
+msgid "Commissions marked as paid: %d."
+msgstr ""
+
+msgid "Commissions paid"
+msgstr ""
+
+msgid "Commissions pending (rental not finished)"
+msgstr ""
+
+msgid "Commissions to pay"
+msgstr ""
+
+msgid "Company"
+msgstr ""
+
+msgid "Company & contract"
+msgstr ""
+
+msgid "Company logo"
+msgstr ""
+
+msgid "Company name"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "Confirm collection"
+msgstr ""
+
+msgid "Confirm delivery"
+msgstr ""
+
+msgid "Confirm signature"
+msgstr ""
+
+msgid "Confirm the booking automatically when it is paid online"
+msgstr ""
+
+msgid "Confirmed"
+msgstr ""
+
+msgid "Confirming your payment…"
+msgstr ""
+
+msgid "Connect to Moloni"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Connection working."
+msgstr ""
+
+msgid "Contact"
+msgstr ""
+
+msgid "Contact person"
+msgstr ""
+
+msgid "Continue setup"
+msgstr ""
+
+msgid "Contract"
+msgstr ""
+
+msgid "Contract %1$s was signed with %2$s km and the delivery recorded %3$s km. A signed contract does not change: if its km are wrong, cancel it and issue a new one."
+msgstr ""
+
+msgid "Contract %s"
+msgstr ""
+
+msgid "Contract created."
+msgstr ""
+
+msgid "Contract extensions"
+msgstr ""
+
+msgid "Contract not found"
+msgstr ""
+
+msgid "Contract not found."
+msgstr ""
+
+msgid "Contract number prefix"
+msgstr ""
+
+msgid "Contract signed"
+msgstr ""
+
+msgid "Contract signed. A copy was emailed to the customer."
+msgstr ""
+
+msgid "Contracts"
+msgstr ""
+
+msgid "Convertible"
+msgstr ""
+
+msgid "Copied."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Copy it now: it is not shown again."
+msgstr ""
+
+msgid "Copy link"
+msgstr ""
+
+msgid "Copy this key now and send it to the partner securely. For security it will not be shown again."
+msgstr ""
+
+msgid "Cost"
+msgstr ""
+
+msgid "Costs"
+msgstr ""
+
+msgid "Could not reach %1$s: %2$s"
+msgstr ""
+
+msgid "Could not reach Stripe: %s"
+msgstr ""
+
+msgid "Country"
+msgstr ""
+
+msgid "Coupon"
+msgstr ""
+
+msgid "Coupon %s"
+msgstr ""
+
+msgid "Coupon applied:"
+msgstr ""
+
+msgid "Coupon code"
+msgstr ""
+
+msgid "Coupon not found."
+msgstr ""
+
+msgid "Create a new address? Calendars subscribed with the current one stop updating."
+msgstr ""
+
+msgid "Create a new page for me"
+msgstr ""
+
+msgid "Create and edit bookings, customers and drivers"
+msgstr ""
+
+msgid "Create key"
+msgstr ""
+
+msgid "Create your first booking to get started."
+msgstr ""
+
+msgid "Credit note"
+msgstr ""
+
+msgid "Credit note for invoice %s"
+msgstr ""
+
+msgid "Credit note issued."
+msgstr ""
+
+msgid "CrisConnect Car Rental"
+msgstr ""
+
+msgid "CrisConnect Car Rental Pro licence"
+msgstr ""
+
+msgid "CrisConnect Car Rental Pro needs the free CrisConnect Car Rental Booking & Fleet plugin installed and active."
+msgstr ""
+
+msgid "CrisConnect Car Rental archive for %1$d, created on %2$s.\nBookings are grouped by pickup date. CSV files use ; and open in Excel.\nKeep this file outside the website (accounting requires 10 years).\n"
+msgstr ""
+
+msgid "CrisConnect Car Rental emails your customers automatically at each step of the rental. Choose which emails go out."
+msgstr ""
+
+msgid "Currency"
+msgstr ""
+
+msgid "Currency and VAT"
+msgstr ""
+
+msgid "Custom period"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Customer chooses quantity"
+msgstr ""
+
+msgid "Customer deleted."
+msgstr ""
+
+msgid "Customer language (emails and contract)"
+msgstr ""
+
+msgid "Customer name"
+msgstr ""
+
+msgid "Customer name is required."
+msgstr ""
+
+msgid "Customer not found."
+msgstr ""
+
+msgid "Customers"
+msgstr ""
+
+msgid "Customers are created automatically from bookings, or add one here."
+msgstr ""
+
+msgid "Customers must accept the terms and conditions"
+msgstr ""
+
+msgid "Daily board of deliveries and collections, with drivers"
+msgstr ""
+
+msgid "Daily rate (€)"
+msgstr ""
+
+msgid "Damage"
+msgstr ""
+
+msgid "Damage / occurrence"
+msgstr ""
+
+msgid "Damage charge: %s"
+msgstr ""
+
+msgid "Damage record not found."
+msgstr ""
+
+msgid "Damages & occurrences"
+msgstr ""
+
+msgid "Damages charged"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Date of birth"
+msgstr ""
+
+msgid "Day"
+msgstr ""
+
+msgid "Days (day/month, one per line or separated by commas)"
+msgstr ""
+
+msgid "Decide later"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete this booking?"
+msgstr ""
+
+msgid "Delete this coupon? Bookings that already used it keep their discount."
+msgstr ""
+
+msgid "Delete this customer?"
+msgstr ""
+
+msgid "Delete this discount?"
+msgstr ""
+
+msgid "Delete this document?"
+msgstr ""
+
+msgid "Delete this expense?"
+msgstr ""
+
+msgid "Delete this extra?"
+msgstr ""
+
+msgid "Delete this location?"
+msgstr ""
+
+msgid "Delete this maintenance record?"
+msgstr ""
+
+msgid "Delete this payment record? An online payment is not refunded by deleting it here."
+msgstr ""
+
+msgid "Delete this price type?"
+msgstr ""
+
+msgid "Delete this record and its photos?"
+msgstr ""
+
+msgid "Delete this restriction?"
+msgstr ""
+
+msgid "Delete this season?"
+msgstr ""
+
+msgid "Delete this tax rate?"
+msgstr ""
+
+msgid "Delete this vehicle?"
+msgstr ""
+
+msgid "Deletes vehicles, bookings, categories and settings when the plugin is deleted."
+msgstr ""
+
+msgid "Deliver"
+msgstr ""
+
+msgid "Deliver and collect vehicles (sees the customer name, phone and place)"
+msgstr ""
+
+msgid "Delivered"
+msgstr ""
+
+msgid "Deliveries and returns whose time has passed but were not recorded here yet. Open each one and record it (km and fuel)."
+msgstr ""
+
+msgid "Deliveries done"
+msgstr ""
+
+msgid "Deliveries today"
+msgstr ""
+
+msgid "Delivery"
+msgstr ""
+
+msgid "Delivery to a hotel or address: ask the customer for it when booking"
+msgstr ""
+
+msgid "Demo bookings refreshed."
+msgstr ""
+
+msgid "Demo data"
+msgstr ""
+
+msgid "Demo data loaded."
+msgstr ""
+
+msgid "Demo data removed."
+msgstr ""
+
+msgid "Demo supplier"
+msgstr ""
+
+msgid "Deposit"
+msgstr ""
+
+msgid "Deposit (%)"
+msgstr ""
+
+msgid "Deposit (refundable, not included in the total)"
+msgstr ""
+
+msgid "Describe the damage or occurrence."
+msgstr ""
+
+msgid "Describe the maintenance or repair."
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Description (optional)"
+msgstr ""
+
+msgid "Description for customers"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Developer ID"
+msgstr ""
+
+msgid "Diesel"
+msgstr ""
+
+msgid "Digital contracts in PDF, signed on screen or by link"
+msgstr ""
+
+msgid "Direct debit"
+msgstr ""
+
+msgid "Discard"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Discount"
+msgstr ""
+
+msgid "Discount (%)"
+msgstr ""
+
+msgid "Discount coupon (optional)"
+msgstr ""
+
+msgid "Discount coupons"
+msgstr ""
+
+msgid "Discount coupons and calendar sync (Google, Outlook, iPhone)"
+msgstr ""
+
+msgid "Discount given"
+msgstr ""
+
+msgid "Discount on"
+msgstr ""
+
+msgid "Do not ask"
+msgstr ""
+
+msgid "Document"
+msgstr ""
+
+msgid "Document issued by default"
+msgstr ""
+
+msgid "Document no."
+msgstr ""
+
+msgid "Document not found."
+msgstr ""
+
+msgid "Document number"
+msgstr ""
+
+msgid "Document series"
+msgstr ""
+
+msgid "Document type"
+msgstr ""
+
+msgid "Documents"
+msgstr ""
+
+msgid "Documents issued"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "Doors"
+msgstr ""
+
+msgid "Download archive"
+msgstr ""
+
+msgid "Download signed contract"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "Drag a booking sideways to change its dates or onto another vehicle to swap the car (price kept), drag its edges to resize, click an empty slot to create one."
+msgstr ""
+
+msgid "Driver details"
+msgstr ""
+
+msgid "Driver name and licence number are required."
+msgstr ""
+
+msgid "Driver not found."
+msgstr ""
+
+msgid "Drivers"
+msgstr ""
+
+msgid "Driving licence"
+msgstr ""
+
+msgid "Driving licence expiry date"
+msgstr ""
+
+msgid "Driving licence issue date"
+msgstr ""
+
+msgid "Driving licence no."
+msgstr ""
+
+msgid "Driving licence number"
+msgstr ""
+
+msgid "Drop-off at that location is not available for this pickup location."
+msgstr ""
+
+msgid "Due"
+msgstr ""
+
+msgid "Duration discount %1$s%% (%2$d+ days)"
+msgstr ""
+
+msgid "Duration discounts"
+msgstr ""
+
+msgid "Economy"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Edit Booking"
+msgstr ""
+
+msgid "Edit Vehicle"
+msgstr ""
+
+msgid "Edit booking"
+msgstr ""
+
+msgid "Edit vehicle"
+msgstr ""
+
+msgid "Electric"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Email colour"
+msgstr ""
+
+msgid "Email link"
+msgstr ""
+
+msgid "Email the invoice PDF to the customer when it is issued"
+msgstr ""
+
+msgid "Emails"
+msgstr ""
+
+msgid "Emails sent"
+msgstr ""
+
+msgid "Emails to customers"
+msgstr ""
+
+msgid "Emails use the company logo and contacts from \"Company and contract\"."
+msgstr ""
+
+msgid "End (empty = until done)"
+msgstr ""
+
+msgid "Enter an amount greater than zero."
+msgstr ""
+
+msgid "Enter the mileage at pickup to generate the contract."
+msgstr ""
+
+msgid "Enter the mileage at return."
+msgstr ""
+
+msgid "Every invoice line needs a description."
+msgstr ""
+
+msgid "Everything else in the rental contract you signed stays the same."
+msgstr ""
+
+msgid "Exact collection address"
+msgstr ""
+
+msgid "Exact delivery address"
+msgstr ""
+
+msgid "Example button"
+msgstr ""
+
+msgid "Example request:"
+msgstr ""
+
+msgid "Existing damages"
+msgstr ""
+
+msgid "Expense not found."
+msgstr ""
+
+msgid "Expense types"
+msgstr ""
+
+msgid "Expenses"
+msgstr ""
+
+msgid "Expired / used up"
+msgstr ""
+
+msgid "Export CSV (Excel)"
+msgstr ""
+
+msgid "Extension %d"
+msgstr ""
+
+msgid "Extension of contract %s"
+msgstr ""
+
+msgid "Extension of rental contract %s"
+msgstr ""
+
+msgid "Extension signed"
+msgstr ""
+
+msgid "Extension signed — rental contract %1$s — %2$s"
+msgstr ""
+
+msgid "Extensions"
+msgstr ""
+
+msgid "Extensions are for signed contracts whose vehicle has not been returned. An unsigned contract is updated from the booking."
+msgstr ""
+
+msgid "Extra name is required."
+msgstr ""
+
+msgid "Extra not found."
+msgstr ""
+
+msgid "Extras"
+msgstr ""
+
+msgid "Extras excl. VAT"
+msgstr ""
+
+msgid "Extras in the commission"
+msgstr ""
+
+msgid "Extras incl. VAT"
+msgstr ""
+
+msgid "Extras marked as fees (e.g. regional tax) never count."
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Fare"
+msgstr ""
+
+msgid "Fare: %s"
+msgstr ""
+
+msgid "Feature"
+msgstr ""
+
+msgid "Features"
+msgstr ""
+
+msgid "Features (one per line)"
+msgstr ""
+
+msgid "Fee (no commission)"
+msgstr ""
+
+msgid "Fee at pickup"
+msgstr ""
+
+msgid "Fee at return"
+msgstr ""
+
+msgid "Fees (e.g. regional tax)"
+msgstr ""
+
+msgid "Fees between locations"
+msgstr ""
+
+msgid "Fees excl. VAT"
+msgstr ""
+
+msgid "File type not allowed. Use PDF, images or Office documents."
+msgstr ""
+
+msgid "Final consumer (no tax number)"
+msgstr ""
+
+msgid "Finance"
+msgstr ""
+
+msgid "Fines"
+msgstr ""
+
+msgid "Finish"
+msgstr ""
+
+msgid "Finish later"
+msgstr ""
+
+msgid "Five vehicles, customers, bookings in every state, expenses and a partner, so you can see CrisConnect Car Rental working. You can remove everything with one click."
+msgstr ""
+
+msgid "Fixed"
+msgstr ""
+
+msgid "Fixed amount per booking"
+msgstr ""
+
+msgid "Fleet"
+msgstr ""
+
+msgid "Fleet on this day (12:00)"
+msgstr ""
+
+msgid "Fleet right now"
+msgstr ""
+
+msgid "Footer message"
+msgstr ""
+
+msgid "For a breakdown, accident or other reason: the customer continues with another car under the same contract and price. The replacement is recorded and printed on the contract."
+msgstr ""
+
+msgid "For any program without a direct connection. Staff issue the invoice in that program; CrisConnect Car Rental shows the customer data and amounts ready to copy, and stores the invoice number and PDF with the booking."
+msgstr ""
+
+msgid "For bookings sent through the partner API, this share of the booking total is recorded as already paid (e.g. 20 % when the partner keeps its commission from the customer, discount included). 0 = only the amount the partner reports as paid."
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "Front"
+msgstr ""
+
+msgid "Fuel"
+msgstr ""
+
+msgid "Fuel level"
+msgstr ""
+
+msgid "Fuel type"
+msgstr ""
+
+msgid "Full amount"
+msgstr ""
+
+msgid "Full name"
+msgstr ""
+
+msgid "GPS"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "General (no vehicle)"
+msgstr ""
+
+msgid "General terms and conditions"
+msgstr ""
+
+msgid "Generate API key"
+msgstr ""
+
+msgid "Generate a contract from any booking."
+msgstr ""
+
+msgid "Generate contract"
+msgstr ""
+
+msgid "Generate new key"
+msgstr ""
+
+msgid "Give your staff access to CrisConnect Car Rental without making them WordPress administrators."
+msgstr ""
+
+msgid "Glass / windscreen"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Grey"
+msgstr ""
+
+msgid "Guide / tour operator"
+msgstr ""
+
+msgid "Hi %1$s,\n\nAs agreed, your rental is extended: return on %2$s, new total %3$s.\n\nPlease review and sign the extension here:\n%4$s\n\nThe link is personal; do not share it.\n\n%5$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nGood news: your booking is confirmed.\n\n[[details]]\n\nPlease bring your driving licence and an identity document when you pick up the vehicle.\n\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nPlease find attached your %2$s.\n\nThank you for choosing us.\n%3$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nThank you. Your rental contract with the signed extension is attached to this email.\n\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nThank you. Your signed rental contract is attached to this email.\n\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nWe received your booking request:\n\n%2$s\n\nIt is confirmed as soon as the deposit is paid. If you have already paid, the confirmation is on its way.\n\n%3$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nWe received your booking request:\n\n%2$s\n\nWe will confirm it shortly.\n\n%3$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nWe received your payment. Thank you!\n\n[[details]]\n\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nYou can pay %2$s for your booking securely online:\n\n[[button]]\n\n[[details]]\n\n%3$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nYour booking was cancelled.\n\n[[details]]\n\nIf this is a mistake, please contact us.\n\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nYour rental contract for %2$s (pickup %3$s) is ready.\n\nPlease review and sign it here:\n%4$s\n\nThe link is personal; do not share it.\n\n%5$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nYour rental is about to start. Here are the details:\n\n[[details]]\n\nPlease bring your driving licence and an identity document.\n\nSee you soon,\n%2$s"
+msgstr ""
+
+msgid "Hi %1$s,\n\nYour rental is almost over. The vehicle is due back at:\n\n[[details]]\n\nIf you need more time, contact us before the return time.\n\nThank you,\n%2$s"
+msgstr ""
+
+msgid "Hi,\n\nThis is how your customers will see the emails sent by CrisConnect Car Rental.\n\n[[details]]\n\n[[button]]\n\n%s"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Hotel / accommodation"
+msgstr ""
+
+msgid "Hotel Atlantic (demo)"
+msgstr ""
+
+msgid "Hotel or address"
+msgstr ""
+
+msgid "Hotel or address where we collect the car"
+msgstr ""
+
+msgid "Hotel or address where we deliver the car"
+msgstr ""
+
+msgid "Hotel, street, door number…"
+msgstr ""
+
+msgid "How your VAT rates are named in InvoiceXpress. {rate} is replaced by the rate, e.g. IVA22 or IVA23."
+msgstr ""
+
+msgid "Hybrid"
+msgstr ""
+
+msgid "I agree to this extension of my rental contract."
+msgstr ""
+
+msgid "I have read and accept the terms and conditions"
+msgstr ""
+
+msgid "I have read the contract and the general terms and I accept them."
+msgstr ""
+
+msgid "ID / passport"
+msgstr ""
+
+msgid "ID / passport expiry"
+msgstr ""
+
+msgid "ID / passport no."
+msgstr ""
+
+msgid "ID / passport place of issue"
+msgstr ""
+
+msgid "ID card or passport number"
+msgstr ""
+
+msgid "ID document expiry date"
+msgstr ""
+
+msgid "ID document place of issue"
+msgstr ""
+
+msgid "Identifier (client ID)"
+msgstr ""
+
+msgid "In InvoiceXpress: Account › Integrations › API."
+msgstr ""
+
+msgid "In Moloni: Settings › Developers (API). Use the redirect address shown below."
+msgstr ""
+
+msgid "In Stripe: Developers › API keys. Use a test key (sk_test_…) to try it first."
+msgstr ""
+
+msgid "In Stripe: Developers › Webhooks › Add endpoint, with this address and the events \"checkout.session.completed\", \"refund.created\" and \"refund.updated\". It confirms payments even if the customer closes the browser, and records refunds made in Stripe."
+msgstr ""
+
+msgid "In TOConline: Empresa › Configurações › Dados API."
+msgstr ""
+
+msgid "In Vendus: Account › API."
+msgstr ""
+
+msgid "In maintenance"
+msgstr ""
+
+msgid "In progress"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "Incident"
+msgstr ""
+
+msgid "Include extras"
+msgstr ""
+
+msgid "Initial setup"
+msgstr ""
+
+msgid "Inspection"
+msgstr ""
+
+msgid "Inspection expiry"
+msgstr ""
+
+msgid "Insurance"
+msgstr ""
+
+msgid "Insurance expiry"
+msgstr ""
+
+msgid "Integrity verified: the content is exactly what was signed."
+msgstr ""
+
+msgid "Interior"
+msgstr ""
+
+msgid "Invalid booking status."
+msgstr ""
+
+msgid "Invalid currency."
+msgstr ""
+
+msgid "Invalid date."
+msgstr ""
+
+msgid "Invalid email address."
+msgstr ""
+
+msgid "Invalid maintenance dates."
+msgstr ""
+
+msgid "Invalid maintenance type or status."
+msgstr ""
+
+msgid "Invalid notification email."
+msgstr ""
+
+msgid "Invalid or missing API key."
+msgstr ""
+
+msgid "Invalid pickup/return dates."
+msgstr ""
+
+msgid "Invalid profile."
+msgstr ""
+
+msgid "Invalid report period."
+msgstr ""
+
+msgid "Invalid restriction dates."
+msgstr ""
+
+msgid "Invalid season dates."
+msgstr ""
+
+msgid "Invalid signature image."
+msgstr ""
+
+msgid "Invalid signature."
+msgstr ""
+
+msgid "Invalid task."
+msgstr ""
+
+msgid "Invalid vehicle status."
+msgstr ""
+
+msgid "Invoice"
+msgstr ""
+
+msgid "Invoice %s issued."
+msgstr ""
+
+msgid "Invoice / receipt"
+msgstr ""
+
+msgid "Invoice PDF (optional)"
+msgstr ""
+
+msgid "Invoice not found."
+msgstr ""
+
+msgid "Invoice sent to the customer."
+msgstr ""
+
+msgid "Invoice-receipt"
+msgstr ""
+
+msgid "InvoiceXpress did not accept the account name or the API key."
+msgstr ""
+
+msgid "InvoiceXpress has not generated the PDF yet. Try again in a moment."
+msgstr ""
+
+msgid "InvoiceXpress is not configured. Add the account name and API key in Settings › Invoicing."
+msgstr ""
+
+msgid "Invoiced (credit notes deducted)"
+msgstr ""
+
+msgid "Invoices"
+msgstr ""
+
+msgid "Invoices issued from bookings appear here."
+msgstr ""
+
+msgid "Invoices issued through InvoiceXpress, Moloni or your own program"
+msgstr ""
+
+msgid "Invoices must be issued by tax-certified software. Connect the invoicing program your company already uses: CrisConnect Car Rental sends it the booking data and it issues the legal invoice, which is then stored with the booking."
+msgstr ""
+
+msgid "Invoicing"
+msgstr ""
+
+msgid "Invoicing program"
+msgstr ""
+
+msgid "Issue invoice"
+msgstr ""
+
+msgid "Issue it in your invoicing program, then record the number here."
+msgstr ""
+
+msgid "Issued"
+msgstr ""
+
+msgid "Issued by %s, with its legal numbering."
+msgstr ""
+
+msgid "Issued on"
+msgstr ""
+
+msgid "Issuing…"
+msgstr ""
+
+msgid "Item not found."
+msgstr ""
+
+msgid "Key"
+msgstr ""
+
+msgid "Key active"
+msgstr ""
+
+msgid "Km of the replacement car"
+msgstr ""
+
+msgid "Km of the returned car"
+msgstr ""
+
+msgid "Last 12 months"
+msgstr ""
+
+msgid "Last month"
+msgstr ""
+
+msgid "Last recorded"
+msgstr ""
+
+msgid "Latitude"
+msgstr ""
+
+msgid "Leasing / financing"
+msgstr ""
+
+msgid "Leave empty to use the calculated price."
+msgstr ""
+
+msgid "Leave empty to use the text above for every customer."
+msgstr ""
+
+msgid "Left as a draft: the program calculated %1$s and the booking total is %2$s. Check it in InvoiceXpress."
+msgstr ""
+
+msgid "Left as a draft: the program calculated %1$s and the booking total is %2$s. Check it in Moloni."
+msgstr ""
+
+msgid "Left side"
+msgstr ""
+
+msgid "Lessee (customer)"
+msgstr ""
+
+msgid "Lessor signature or company stamp"
+msgstr ""
+
+msgid "Let customers pay by card when they book. The money goes straight to your own Stripe account; CrisConnect Car Rental never sees card details."
+msgstr ""
+
+msgid "Licence"
+msgstr ""
+
+msgid "Licence activated. Thank you!"
+msgstr ""
+
+msgid "Licence active"
+msgstr ""
+
+msgid "Licence expired"
+msgstr ""
+
+msgid "Licence expiry"
+msgstr ""
+
+msgid "Licence issue date"
+msgstr ""
+
+msgid "Licence not valid"
+msgstr ""
+
+msgid "License plate"
+msgstr ""
+
+msgid "Link copied — you can send it by WhatsApp or SMS."
+msgstr ""
+
+msgid "Live mode: real payments"
+msgstr ""
+
+msgid "Load demo data"
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Location fee promotion"
+msgstr ""
+
+msgid "Location name is required."
+msgstr ""
+
+msgid "Location not found."
+msgstr ""
+
+msgid "Locations"
+msgstr ""
+
+msgid "Locations & extras"
+msgstr ""
+
+msgid "Longitude"
+msgstr ""
+
+msgid "Luggage (bags)"
+msgstr ""
+
+msgid "MB Way"
+msgstr ""
+
+msgid "Main and additional drivers authorised on this rental."
+msgstr ""
+
+msgid "Main driver"
+msgstr ""
+
+msgid "Maintenance"
+msgstr ""
+
+msgid "Maintenance & repairs"
+msgstr ""
+
+msgid "Maintenance record not found."
+msgstr ""
+
+msgid "Manage team members and their profiles"
+msgstr ""
+
+msgid "Mandatory"
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "Map"
+msgstr ""
+
+msgid "Margin"
+msgstr ""
+
+msgid "Mark %s in earned commissions as paid?"
+msgstr ""
+
+msgid "Mark as paid"
+msgstr ""
+
+msgid "Mark fees such as the regional tax: they never count towards partner commissions."
+msgstr ""
+
+msgid "Max days"
+msgstr ""
+
+msgid "Max. uses"
+msgstr ""
+
+msgid "Maximum"
+msgstr ""
+
+msgid "Maximum per booking (0 = no maximum)"
+msgstr ""
+
+msgid "Maximum rental for this period is %d days."
+msgstr ""
+
+msgid "Mechanical"
+msgstr ""
+
+msgid "Method"
+msgstr ""
+
+msgid "Mileage"
+msgstr ""
+
+msgid "Mileage (km)"
+msgstr ""
+
+msgid "Mileage at pickup"
+msgstr ""
+
+msgid "Mileage at return"
+msgstr ""
+
+msgid "Min days"
+msgstr ""
+
+msgid "Min. days"
+msgstr ""
+
+msgid "Minimum days must be at least 1."
+msgstr ""
+
+msgid "Minimum rental days"
+msgstr ""
+
+msgid "Minimum rental for this period is %d days."
+msgstr ""
+
+msgid "Minor"
+msgstr ""
+
+msgid "Missing fuel"
+msgstr ""
+
+msgid "Missing fuel (%d/8 of a tank)"
+msgstr ""
+
+msgid "Missing fuel, fixed fee"
+msgstr ""
+
+msgid "Missing fuel, price per 1/8 of a tank"
+msgstr ""
+
+msgid "Model"
+msgstr ""
+
+msgid "Model on the website (units with the same model are shown as one)"
+msgstr ""
+
+msgid "Moderate"
+msgstr ""
+
+msgid "Moloni connected. Now choose the company and series."
+msgstr ""
+
+msgid "Moloni did not accept the connection. Check the Developer ID, the client secret and the redirect address."
+msgstr ""
+
+msgid "Moloni did not authorise the connection."
+msgstr ""
+
+msgid "Moloni did not return the PDF link."
+msgstr ""
+
+msgid "Moloni is not connected."
+msgstr ""
+
+msgid "Moloni is not connected. Connect it in Settings › Invoicing."
+msgstr ""
+
+msgid "Move this booking to %s? Dates and price stay the same."
+msgstr ""
+
+msgid "NIF"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Name and a code with at least 3 letters or numbers are required."
+msgstr ""
+
+msgid "Name and a valid email are required."
+msgstr ""
+
+msgid "Needs attention"
+msgstr ""
+
+msgid "Net revenue"
+msgstr ""
+
+msgid "New booking"
+msgstr ""
+
+msgid "New booking request #%d"
+msgstr ""
+
+msgid "New category…"
+msgstr ""
+
+msgid "New customer"
+msgstr ""
+
+msgid "New partner"
+msgstr ""
+
+msgid "New type, e.g. Tyres"
+msgstr ""
+
+msgid "New vehicle"
+msgstr ""
+
+msgid "Next service at (km)"
+msgstr ""
+
+msgid "No API key yet."
+msgstr ""
+
+msgid "No bookings for this partner yet."
+msgstr ""
+
+msgid "No bookings match these filters."
+msgstr ""
+
+msgid "No bookings picked up in this period."
+msgstr ""
+
+msgid "No bookings used a coupon in this period."
+msgstr ""
+
+msgid "No bookings yet"
+msgstr ""
+
+msgid "No categories yet — add one below."
+msgstr ""
+
+msgid "No collections on this day."
+msgstr ""
+
+msgid "No contract"
+msgstr ""
+
+msgid "No contracts yet"
+msgstr ""
+
+msgid "No customers yet"
+msgstr ""
+
+msgid "No damages or occurrences recorded."
+msgstr ""
+
+msgid "No deliveries on this day."
+msgstr ""
+
+msgid "No documents yet."
+msgstr ""
+
+msgid "No drivers registered yet."
+msgstr ""
+
+msgid "No emails sent to the customer yet."
+msgstr ""
+
+msgid "No expenses in this period."
+msgstr ""
+
+msgid "No expenses match the filters."
+msgstr ""
+
+msgid "No extra cover"
+msgstr ""
+
+msgid "No file was uploaded."
+msgstr ""
+
+msgid "No history yet."
+msgstr ""
+
+msgid "No invoices in this period"
+msgstr ""
+
+msgid "No invoicing program connected yet."
+msgstr ""
+
+msgid "No key yet."
+msgstr ""
+
+msgid "No licence"
+msgstr ""
+
+msgid "No logo"
+msgstr ""
+
+msgid "No maintenance recorded."
+msgstr ""
+
+msgid "No page has the booking form yet."
+msgstr ""
+
+msgid "No partner"
+msgstr ""
+
+msgid "No partners yet"
+msgstr ""
+
+msgid "No rentals yet."
+msgstr ""
+
+msgid "No signature"
+msgstr ""
+
+msgid "No vehicles available for these dates. Try a different period."
+msgstr ""
+
+msgid "No vehicles yet."
+msgstr ""
+
+msgid "No, staff click \"Issue invoice\""
+msgstr ""
+
+msgid "No."
+msgstr ""
+
+msgid "None recorded"
+msgstr ""
+
+msgid "Not available in this period."
+msgstr ""
+
+msgid "Not washed yet"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Note pre-filled on each extension"
+msgstr ""
+
+msgid "Notes"
+msgstr ""
+
+msgid "Notes (requests…)"
+msgstr ""
+
+msgid "Notification email"
+msgstr ""
+
+msgid "Now"
+msgstr ""
+
+msgid "Number of the credit note issued in your invoicing program:"
+msgstr ""
+
+msgid "OAuth address"
+msgstr ""
+
+msgid "Occupancy"
+msgstr ""
+
+msgid "Occupancy this month"
+msgstr ""
+
+msgid "Occupied"
+msgstr ""
+
+msgid "One ZIP with the year's contracts, invoices, customer documents and the lists of bookings, customers, payments and expenses (Excel). Keep it outside the website: accounting records must be kept for 10 years."
+msgstr ""
+
+msgid "One fee whenever the vehicle comes back with less fuel, whatever the amount missing. When filled in, it replaces the price per 1/8."
+msgstr ""
+
+msgid "One per line (e.g. www.example.com). Only needed when bookings come from a website outside WordPress; any other address goes back to the booking page."
+msgstr ""
+
+msgid "One-way fee"
+msgstr ""
+
+msgid "Online (Stripe)"
+msgstr ""
+
+msgid "Online payment link"
+msgstr ""
+
+msgid "Online payments (Stripe)"
+msgstr ""
+
+msgid "Online payments (Stripe), payment links and payment records"
+msgstr ""
+
+msgid "Only a closed contract can be reopened."
+msgstr ""
+
+msgid "Only a manager can reopen a contract."
+msgstr ""
+
+msgid "Only at these locations"
+msgstr ""
+
+msgid "Only drafts and failed attempts can be discarded. Issued invoices are cancelled with a credit note."
+msgstr ""
+
+msgid "Only for"
+msgstr ""
+
+msgid "Only for a booking website outside WordPress that uses the public API. Its server sends this key in the X-DriveBook-Site-Key header, so its bookings are not held to the per-visitor limit (the website limits its own visitors)."
+msgstr ""
+
+msgid "Only for bookings from these partners"
+msgstr ""
+
+msgid "Only for these vehicles"
+msgstr ""
+
+msgid "Only for these vehicles (none ticked = every vehicle):"
+msgstr ""
+
+msgid "Only issued invoices can be credited."
+msgstr ""
+
+msgid "Only my tasks"
+msgstr ""
+
+msgid "Only pending or confirmed bookings can be delivered."
+msgstr ""
+
+msgid "Only unsigned contracts can be sent for signature."
+msgstr ""
+
+msgid "Only unsigned contracts can be updated."
+msgstr ""
+
+msgid "Only used on lines with 0% VAT (e.g. M99). Ask your accountant."
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Open CrisConnect Car Rental, view fleet, calendar and bookings"
+msgstr ""
+
+msgid "Open Settings › Invoicing"
+msgstr ""
+
+msgid "Open booking"
+msgstr ""
+
+msgid "Open bookings"
+msgstr ""
+
+msgid "Open contract"
+msgstr ""
+
+msgid "Open damages"
+msgstr ""
+
+msgid "Open the setup assistant"
+msgstr ""
+
+msgid "Operational data"
+msgstr ""
+
+msgid "Operations"
+msgstr ""
+
+msgid "Optional"
+msgstr ""
+
+msgid "Optional. The Vendus payment method used on invoice-receipts (Vendus › Settings › Payment types). Empty uses the first active one in your Vendus account."
+msgstr ""
+
+msgid "Optional. The most this extra can cost per booking, e.g. a regional tax charged for 10 days at most (2 €/day, maximum 20 €)."
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Other calendars › + › From URL, and paste the address."
+msgstr ""
+
+msgid "Other program (manual)"
+msgstr ""
+
+msgid "Other websites customers can return to after paying"
+msgstr ""
+
+msgid "Out-of-hours fee"
+msgstr ""
+
+msgid "Overdue"
+msgstr ""
+
+msgid "Page not found."
+msgstr ""
+
+msgid "Page with the terms and conditions"
+msgstr ""
+
+msgid "Page {page} of {pages}"
+msgstr ""
+
+msgid "Paid"
+msgstr ""
+
+msgid "Paid in full"
+msgstr ""
+
+msgid "Paid to the partner"
+msgstr ""
+
+msgid "Parking"
+msgstr ""
+
+msgid "Partner"
+msgstr ""
+
+msgid "Partner code"
+msgstr ""
+
+msgid "Partner code (optional)"
+msgstr ""
+
+msgid "Partner link"
+msgstr ""
+
+msgid "Partner not found."
+msgstr ""
+
+msgid "Partners"
+msgstr ""
+
+msgid "Partners with commissions, referral links and API"
+msgstr ""
+
+msgid "Pay %s"
+msgstr ""
+
+msgid "Payment link for %s created."
+msgstr ""
+
+msgid "Payment link for booking #%1$d — %2$s"
+msgstr ""
+
+msgid "Payment method"
+msgstr ""
+
+msgid "Payment method ID"
+msgstr ""
+
+msgid "Payment methods for expenses"
+msgstr ""
+
+msgid "Payment not completed"
+msgstr ""
+
+msgid "Payment not confirmed yet"
+msgstr ""
+
+msgid "Payment not found."
+msgstr ""
+
+msgid "Payment received for booking #%1$d — %2$s"
+msgstr ""
+
+msgid "Payment received!"
+msgstr ""
+
+msgid "Payment reference (e.g. bank transfer)"
+msgstr ""
+
+msgid "Payment term"
+msgstr ""
+
+msgid "Payments"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Per day"
+msgstr ""
+
+msgid "Percent of rental (%)"
+msgstr ""
+
+msgid "Percentage applied to the daily rate for days inside the season, on every vehicle or only on the ones you pick. Rentals spanning seasons are priced day by day."
+msgstr ""
+
+msgid "Percentage of the booking"
+msgstr ""
+
+msgid "Petrol"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Photo"
+msgstr ""
+
+msgid "Photo gallery"
+msgstr ""
+
+msgid "Photos"
+msgstr ""
+
+msgid "Pickup"
+msgstr ""
+
+msgid "Pickup and return at these locations"
+msgstr ""
+
+msgid "Pickup data"
+msgstr ""
+
+msgid "Pickup location"
+msgstr ""
+
+msgid "Pickup reminder"
+msgstr ""
+
+msgid "Place of birth"
+msgstr ""
+
+msgid "Plan"
+msgstr ""
+
+msgid "Please accept the terms and conditions."
+msgstr ""
+
+msgid "Please confirm you agree to the extension."
+msgstr ""
+
+msgid "Please confirm you have read and accept the contract."
+msgstr ""
+
+msgid "Please enter a valid date in: %s"
+msgstr ""
+
+msgid "Please fill in: %s"
+msgstr ""
+
+msgid "Please sign in the box first."
+msgstr ""
+
+msgid "Please sign in the box."
+msgstr ""
+
+msgid "Please sign the extension of your rental contract %1$s — %2$s"
+msgstr ""
+
+msgid "Please sign your rental contract %1$s — %2$s"
+msgstr ""
+
+msgid "Please write the signer's full name."
+msgstr ""
+
+msgid "Please write your full name."
+msgstr ""
+
+msgid "Plugin licence"
+msgstr ""
+
+msgid "Postal code"
+msgstr ""
+
+msgid "Preparing the archive…"
+msgstr ""
+
+msgid "Price"
+msgstr ""
+
+msgid "Price by duration (from days:€ per day)"
+msgstr ""
+
+msgid "Price by duration: write \"from days:price per day\", for example 4:45, 8:40 (2 days or more, each number of days once)."
+msgstr ""
+
+msgid "Price type name is required."
+msgstr ""
+
+msgid "Price type not found."
+msgstr ""
+
+msgid "Price types"
+msgstr ""
+
+msgid "Prices"
+msgstr ""
+
+msgid "Prices & taxes"
+msgstr ""
+
+msgid "Prices include tax"
+msgstr ""
+
+msgid "Prices, taxes, locations, extras and settings"
+msgstr ""
+
+msgid "Print"
+msgstr ""
+
+msgid "Printed on the contract above the company name, next to the customer's signature. A scan or photo on a white background works best."
+msgstr ""
+
+msgid "Private document archive and damage reports with photos"
+msgstr ""
+
+msgid "Profile"
+msgstr ""
+
+msgid "Profit"
+msgstr ""
+
+msgid "Profit this month"
+msgstr ""
+
+msgid "Profitability by vehicle"
+msgstr ""
+
+msgid "Promotional location fee"
+msgstr ""
+
+msgid "Purchase date"
+msgstr ""
+
+msgid "Purchase price"
+msgstr ""
+
+msgid "Qty"
+msgstr ""
+
+msgid "Rate (%)"
+msgstr ""
+
+msgid "Re-reads the booking (customer, drivers, prices) into the contract. Only possible before signing."
+msgstr ""
+
+msgid "Read the terms"
+msgstr ""
+
+msgid "Rear"
+msgstr ""
+
+msgid "Reason"
+msgstr ""
+
+msgid "Reason for the credit note (it is printed on the document):"
+msgstr ""
+
+msgid "Recalculate commissions"
+msgstr ""
+
+msgid "Recalculate the commissions not yet paid with this partner’s current rules? Paid commissions do not change."
+msgstr ""
+
+msgid "Record"
+msgstr ""
+
+msgid "Record damage"
+msgstr ""
+
+msgid "Record extension"
+msgstr ""
+
+msgid "Record invoice"
+msgstr ""
+
+msgid "Record payment"
+msgstr ""
+
+msgid "Red"
+msgstr ""
+
+msgid "Redirect address"
+msgstr ""
+
+msgid "Redirect address (paste it in Moloni when creating the developer credentials)"
+msgstr ""
+
+msgid "Reference / note"
+msgstr ""
+
+msgid "Refresh demo bookings"
+msgstr ""
+
+msgid "Refund"
+msgstr ""
+
+msgid "Register return"
+msgstr ""
+
+msgid "Registration & inspection"
+msgstr ""
+
+msgid "Registration document"
+msgstr ""
+
+msgid "Release"
+msgstr ""
+
+msgid "Reminder before pickup"
+msgstr ""
+
+msgid "Reminder before return"
+msgstr ""
+
+msgid "Reminder when a contract sent for signature is still unsigned after one day"
+msgstr ""
+
+msgid "Reminder: pickup of your %1$s — %2$s"
+msgstr ""
+
+msgid "Reminder: return of your %1$s — %2$s"
+msgstr ""
+
+msgid "Reminder: your rental contract %1$s is waiting for your signature — %2$s"
+msgstr ""
+
+msgid "Remove access"
+msgstr ""
+
+msgid "Remove all data on uninstall"
+msgstr ""
+
+msgid "Remove all demo vehicles, bookings and customers? Your own data is not touched."
+msgstr ""
+
+msgid "Remove demo data"
+msgstr ""
+
+msgid "Remove from this site"
+msgstr ""
+
+msgid "Remove it before moving CrisConnect Car Rental to another address, so the licence can be activated there."
+msgstr ""
+
+msgid "Remove it before you start working with real bookings."
+msgstr ""
+
+msgid "Remove logo"
+msgstr ""
+
+msgid "Remove photo"
+msgstr ""
+
+msgid "Remove the licence from this site? It stops receiving updates until you activate it again."
+msgstr ""
+
+msgid "Remove this person's access to CrisConnect Car Rental? Their WordPress account is kept."
+msgstr ""
+
+msgid "Renew licence"
+msgstr ""
+
+msgid "Renew the licence"
+msgstr ""
+
+msgid "Rental"
+msgstr ""
+
+msgid "Rental (%d days)"
+msgstr ""
+
+msgid "Rental (1 day)"
+msgstr ""
+
+msgid "Rental contract %s"
+msgstr ""
+
+msgid "Rental days"
+msgstr ""
+
+msgid "Rental excl. VAT"
+msgstr ""
+
+msgid "Rental history"
+msgstr ""
+
+msgid "Rental incl. VAT"
+msgstr ""
+
+msgid "Rental only (no extras)"
+msgstr ""
+
+msgid "Rental only (not extras or fees)"
+msgstr ""
+
+msgid "Rental period"
+msgstr ""
+
+msgid "Rentals"
+msgstr ""
+
+msgid "Reopen contract (undo the return)"
+msgstr ""
+
+msgid "Repair"
+msgstr ""
+
+msgid "Repair estimate"
+msgstr ""
+
+msgid "Replace every booking, expense and damage of the demo vehicles, including any you added to them, with a fresh set dated around today? The vehicles and their photos are kept."
+msgstr ""
+
+msgid "Replace key"
+msgstr ""
+
+msgid "Replace vehicle"
+msgstr ""
+
+msgid "Replacement vehicle"
+msgstr ""
+
+msgid "Replaces the location fee with a lower amount when the pickup and the return are both at one of the chosen locations, the rental lasts at least the minimum days and the booking is made by the end date. Choose partners to offer it only on their websites; leave them empty for every channel."
+msgstr ""
+
+msgid "Reports"
+msgstr ""
+
+msgid "Request received!"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Reset address"
+msgstr ""
+
+msgid "Resolved"
+msgstr ""
+
+msgid "Restore default text"
+msgstr ""
+
+msgid "Restriction name is required."
+msgstr ""
+
+msgid "Restriction not found."
+msgstr ""
+
+msgid "Restrictions"
+msgstr ""
+
+msgid "Return"
+msgstr ""
+
+msgid "Return location"
+msgstr ""
+
+msgid "Return mileage cannot be lower than the pickup mileage."
+msgstr ""
+
+msgid "Return on purchase"
+msgstr ""
+
+msgid "Return reminder"
+msgstr ""
+
+msgid "Returned on"
+msgstr ""
+
+msgid "Revenue by category"
+msgstr ""
+
+msgid "Revenue generated"
+msgstr ""
+
+msgid "Revenue this month"
+msgstr ""
+
+msgid "Revenue vs costs — last 12 months"
+msgstr ""
+
+msgid "Revenue, costs and profit per vehicle, with expenses and maintenance"
+msgstr ""
+
+msgid "Revenue, costs, reports and invoicing"
+msgstr ""
+
+msgid "Review and sign the contract"
+msgstr ""
+
+msgid "Review and sign the extension"
+msgstr ""
+
+msgid "Revoke key"
+msgstr ""
+
+msgid "Revoke this key? The partner will lose API access."
+msgstr ""
+
+msgid "Right side"
+msgstr ""
+
+msgid "Roof"
+msgstr ""
+
+msgid "Rules applied to the public booking form only — staff can always override."
+msgstr ""
+
+msgid "SUV"
+msgstr ""
+
+msgid "Sales"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save and continue"
+msgstr ""
+
+msgid "Save the Moloni Developer ID and client secret first."
+msgstr ""
+
+msgid "Save the booking first to add drivers."
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Search Bookings"
+msgstr ""
+
+msgid "Search Vehicles"
+msgstr ""
+
+msgid "Search by name, email, phone or tax ID…"
+msgstr ""
+
+msgid "Search by number, customer or plate…"
+msgstr ""
+
+msgid "Search supplier, document, notes…"
+msgstr ""
+
+msgid "Searching available vehicles…"
+msgstr ""
+
+msgid "Season name is required."
+msgstr ""
+
+msgid "Seasons"
+msgstr ""
+
+msgid "Seats"
+msgstr ""
+
+msgid "Secret"
+msgstr ""
+
+msgid "See CrisConnect Car Rental Pro"
+msgstr ""
+
+msgid "See your bookings in the calendar you already use. It updates by itself (usually every few hours); it is read-only."
+msgstr ""
+
+msgid "Select a vehicle…"
+msgstr ""
+
+msgid "Send booking request"
+msgstr ""
+
+msgid "Send by email"
+msgstr ""
+
+msgid "Send test email"
+msgstr ""
+
+msgid "Send the returned car to maintenance"
+msgstr ""
+
+msgid "Send the test email to:"
+msgstr ""
+
+msgid "Sent to the customer by email."
+msgstr ""
+
+msgid "Series for credit notes"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Set the VAT rate of your region (for example 23 on the mainland, 22 in Madeira, 16 in the Azores)."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Setup complete. Welcome to CrisConnect Car Rental!"
+msgstr ""
+
+msgid "Severe"
+msgstr ""
+
+msgid "Severity"
+msgstr ""
+
+msgid "Share of the purchase price already recovered as profit."
+msgstr ""
+
+msgid "Share of the total the partner collects from the customer (%)"
+msgstr ""
+
+msgid "Shown by Stripe after you create the webhook below."
+msgstr ""
+
+msgid "Shown in your booking emails and documents."
+msgstr ""
+
+msgid "Shown on contracts. The general terms are copied into each contract when it is issued."
+msgstr ""
+
+msgid "Sign contract"
+msgstr ""
+
+msgid "Sign here"
+msgstr ""
+
+msgid "Sign here (in person)"
+msgstr ""
+
+msgid "Sign remotely"
+msgstr ""
+
+msgid "Sign the extension"
+msgstr ""
+
+msgid "Sign with your finger or mouse in the box above."
+msgstr ""
+
+msgid "Signature"
+msgstr ""
+
+msgid "Signatures"
+msgstr ""
+
+msgid "Signed"
+msgstr ""
+
+msgid "Signed by"
+msgstr ""
+
+msgid "Signed by %1$s on %2$s."
+msgstr ""
+
+msgid "Signed by the customer"
+msgstr ""
+
+msgid "Signed contract %s"
+msgstr ""
+
+msgid "Signed electronically via secure link by %1$s on %2$s"
+msgstr ""
+
+msgid "Signed in person"
+msgstr ""
+
+msgid "Signed via secure link"
+msgstr ""
+
+msgid "Signer full name"
+msgstr ""
+
+msgid "Signing link sent."
+msgstr ""
+
+msgid "Signing…"
+msgstr ""
+
+msgid "Since purchase"
+msgstr ""
+
+msgid "Sites in use"
+msgstr ""
+
+msgid "Sorry, this vehicle was just booked for that period. Please pick another vehicle or dates."
+msgstr ""
+
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+msgid "Sort by this column (click again to reverse)"
+msgstr ""
+
+msgid "Special dates fee"
+msgstr ""
+
+msgid "Spent"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Still to pay"
+msgstr ""
+
+msgid "Stopped (maintenance)"
+msgstr ""
+
+msgid "Stripe did not return a payment page."
+msgstr ""
+
+msgid "Stripe is not configured. Add your secret key in Settings › Payments."
+msgstr ""
+
+msgid "Stripe payments are recorded automatically."
+msgstr ""
+
+msgid "Stripe refused the request: %s"
+msgstr ""
+
+msgid "Stripe secret key"
+msgstr ""
+
+msgid "Subscribe to calendar"
+msgstr ""
+
+msgid "Summary"
+msgstr ""
+
+msgid "Supplier / workshop"
+msgstr ""
+
+msgid "TOConline calculated %1$s and the booking total is %2$s. Check the document in TOConline."
+msgstr ""
+
+msgid "TOConline did not accept the API details."
+msgstr ""
+
+msgid "TOConline did not return the PDF. Try again in a moment."
+msgstr ""
+
+msgid "TOConline is not configured. Copy the API details in Settings › Invoicing."
+msgstr ""
+
+msgid "TOTAL"
+msgstr ""
+
+msgid "Take this task"
+msgstr ""
+
+msgid "Tax ID (NIF)"
+msgstr ""
+
+msgid "Tax ID (for the invoice)"
+msgstr ""
+
+msgid "Tax ID (optional, for the invoice)"
+msgstr ""
+
+msgid "Tax name"
+msgstr ""
+
+msgid "Tax name is required."
+msgstr ""
+
+msgid "Tax rate not found."
+msgstr ""
+
+msgid "Tax rates"
+msgstr ""
+
+msgid "Team"
+msgstr ""
+
+msgid "Team member added. They will receive an email to set their password."
+msgstr ""
+
+msgid "Team member not found."
+msgstr ""
+
+msgid "Team with roles and permissions"
+msgstr ""
+
+msgid "Tell us the hotel or address where we deliver and collect the car."
+msgstr ""
+
+msgid "Terms and conditions in English (for customers whose language is English)"
+msgstr ""
+
+msgid "Terms and conditions in French (for customers whose language is French)"
+msgstr ""
+
+msgid "Test connection"
+msgstr ""
+
+msgid "Test email sent to %s."
+msgstr ""
+
+msgid "Test email — %s"
+msgstr ""
+
+msgid "Test mode"
+msgstr ""
+
+msgid "Test mode: no real money is charged"
+msgstr ""
+
+msgid "Thank you. A copy was sent to your email."
+msgstr ""
+
+msgid "Thank you. Your booking is paid and we sent you an email with the details."
+msgstr ""
+
+msgid "The %1$s%% VAT rate does not exist in the %2$s region set for Vendus. Check the VAT region in Settings › Invoicing."
+msgstr ""
+
+msgid "The API key works, but Vendus needs a register of type \"API\" to issue documents. In Vendus, create a register and choose the type API, then test again."
+msgstr ""
+
+msgid "The Moloni connection expired. Click \"Connect to Moloni\" again."
+msgstr ""
+
+msgid "The PDF could not be downloaded from the invoicing program."
+msgstr ""
+
+msgid "The Portuguese tax number (NIF) is not valid."
+msgstr ""
+
+msgid "The agreed total is kept. The calculated price is only used if you choose it."
+msgstr ""
+
+msgid "The amount must be greater than zero."
+msgstr ""
+
+msgid "The amounts above are what you should type in your invoicing program. CrisConnect Car Rental only keeps the record: number, total and PDF."
+msgstr ""
+
+msgid "The archive could not be created."
+msgstr ""
+
+msgid "The best matching rule (highest minimum ≤ rental days) is applied to the rental amount."
+msgstr ""
+
+msgid "The booking changed after the contract was signed"
+msgstr ""
+
+msgid "The booking form is added to the page you choose. Partner links also point to this page."
+msgstr ""
+
+msgid "The connection works, but the Vendus API register is in test mode: invoices will be test documents with no fiscal value. In Vendus, open the register and switch it to normal mode."
+msgstr ""
+
+msgid "The contract could not be created."
+msgstr ""
+
+msgid "The coupon code needs at least 3 letters or numbers."
+msgstr ""
+
+msgid "The current key will stop working immediately. Continue?"
+msgstr ""
+
+msgid "The customer can book more than one (e.g. two child seats); each one is charged. Without this, at most one."
+msgstr ""
+
+msgid "The customer can sign here on this device, or receive a secure link to sign on their phone."
+msgstr ""
+
+msgid "The customer email is not valid."
+msgstr ""
+
+msgid "The customer has no valid email address."
+msgstr ""
+
+msgid "The customer name is required on the invoice."
+msgstr ""
+
+msgid "The customer name is required."
+msgstr ""
+
+msgid "The customer receives a personal link, reviews the contract and signs with their finger."
+msgstr ""
+
+msgid "The demo data is already loaded."
+msgstr ""
+
+msgid "The demo vehicles no longer exist. Remove the demo data and load it again."
+msgstr ""
+
+msgid "The discount must be greater than zero."
+msgstr ""
+
+msgid "The driving licence expires before the return date."
+msgstr ""
+
+msgid "The email could not be sent."
+msgstr ""
+
+msgid "The file could not be saved."
+msgstr ""
+
+msgid "The file is empty or too large."
+msgstr ""
+
+msgid "The first part of your InvoiceXpress address: for \"minhaempresa.app.invoicexpress.com\" type \"minhaempresa\"."
+msgstr ""
+
+msgid "The invoice could not be recorded. Nothing was sent to the invoicing program."
+msgstr ""
+
+msgid "The invoice has no amount to charge."
+msgstr ""
+
+msgid "The invoice needs a PDF and a customer email to be sent."
+msgstr ""
+
+msgid "The lessee"
+msgstr ""
+
+msgid "The lessor"
+msgstr ""
+
+msgid "The licence could not be validated."
+msgstr ""
+
+msgid "The licence server could not be reached. Please try again later."
+msgstr ""
+
+msgid "The licence will be activated for: %s"
+msgstr ""
+
+msgid "The page of your website where customers search and book vehicles."
+msgstr ""
+
+msgid "The pickup date is in the past."
+msgstr ""
+
+msgid "The program returned an invalid PDF address."
+msgstr ""
+
+msgid "The program that issued this invoice is no longer available."
+msgstr ""
+
+msgid "The reason for the credit note is required."
+msgstr ""
+
+msgid "The record this document belongs to was not found."
+msgstr ""
+
+msgid "The report period cannot exceed 5 years."
+msgstr ""
+
+msgid "The vehicle is not available in this period."
+msgstr ""
+
+msgid "The website using the current key stops working until it gets the new one. Replace it?"
+msgstr ""
+
+msgid "There are no earned commissions to pay."
+msgstr ""
+
+msgid "There is no %s%% VAT rate in your Moloni account. Create it in Moloni (Settings › Taxes) and try again."
+msgstr ""
+
+msgid "There is no demo data to remove."
+msgstr ""
+
+msgid "These details appear in your booking emails and documents. You can change them later in Settings."
+msgstr ""
+
+msgid "This booking already has a contract."
+msgstr ""
+
+msgid "This booking already has an invoice. Issue a credit note first, or confirm that this is an additional invoice."
+msgstr ""
+
+msgid "This booking already has an invoice. Issue an additional one?"
+msgstr ""
+
+msgid "This booking has already started and can no longer be cancelled through the API. Please contact the rental company."
+msgstr ""
+
+msgid "This booking has not been delivered yet. Record the delivery first (Operations › Deliver)."
+msgstr ""
+
+msgid "This booking has nothing left to pay."
+msgstr ""
+
+msgid "This booking is already completed or cancelled."
+msgstr ""
+
+msgid "This contract cannot be signed (already signed or cancelled)."
+msgstr ""
+
+msgid "This contract is already closed or cancelled."
+msgstr ""
+
+msgid "This coupon code already exists."
+msgstr ""
+
+msgid "This coupon code does not exist."
+msgstr ""
+
+msgid "This coupon has already been used the maximum number of times."
+msgstr ""
+
+msgid "This coupon is not valid at the moment."
+msgstr ""
+
+msgid "This coupon needs a rental of at least %d days."
+msgstr ""
+
+msgid "This customer has bookings and cannot be deleted."
+msgstr ""
+
+msgid "This does not look like a CrisConnect Car Rental licence key."
+msgstr ""
+
+msgid "This extension cannot be signed (already signed or cancelled)."
+msgstr ""
+
+msgid "This invoice already has a credit note."
+msgstr ""
+
+msgid "This is a Vendus test document with no fiscal value: the Vendus API register is in test mode. Switch it to normal mode in Vendus and issue the invoice again."
+msgstr ""
+
+msgid "This licence has expired. Renew it to keep receiving updates."
+msgstr ""
+
+msgid "This licence is already in use on the maximum number of sites. Deactivate it on another site first."
+msgstr ""
+
+msgid "This licence is not activated for this site."
+msgstr ""
+
+msgid "This licence key does not exist."
+msgstr ""
+
+msgid "This licence was cancelled."
+msgstr ""
+
+msgid "This link is invalid or the contract was cancelled. Please contact us."
+msgstr ""
+
+msgid "This module is under construction."
+msgstr ""
+
+msgid "This month"
+msgstr ""
+
+msgid "This partner code is already in use."
+msgstr ""
+
+msgid "This person cannot do deliveries and collections."
+msgstr ""
+
+msgid "This program does not provide the PDF automatically. Attach it manually."
+msgstr ""
+
+msgid "This server cannot create ZIP files (PHP zip extension missing). Ask your host to enable it."
+msgstr ""
+
+msgid "This vehicle is not available for those dates."
+msgstr ""
+
+msgid "This vehicle is not waiting for cleaning."
+msgstr ""
+
+msgid "This year"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "To collect"
+msgstr ""
+
+msgid "To deliver"
+msgstr ""
+
+msgid "To extend the rental, change the return date (and the price) in the booking first, then come back here to record the extension. The signed contract is kept as it is."
+msgstr ""
+
+msgid "To pay"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Tolls"
+msgstr ""
+
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+msgid "Too many booking requests. Please try again later."
+msgstr ""
+
+msgid "Too many requests. Please try again in a minute."
+msgstr ""
+
+msgid "Top customers"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Transmission"
+msgstr ""
+
+msgid "Travel agency"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Type a name for the expense type."
+msgstr ""
+
+msgid "Type the company name."
+msgstr ""
+
+msgid "Type the number of the document issued in your invoicing program."
+msgstr ""
+
+msgid "Type the vehicle's mileage at pickup, as shown on the dashboard."
+msgstr ""
+
+msgid "Tyres"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Uncategorised"
+msgstr ""
+
+msgid "Undo the return recorded on this contract? The return km and fuel are cleared and the car gets back the km it left with."
+msgstr ""
+
+msgid "Unit price (excl. VAT)"
+msgstr ""
+
+msgid "Unit price (incl. VAT)"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unpaid"
+msgstr ""
+
+msgid "Until"
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Update contract"
+msgstr ""
+
+msgid "Upload"
+msgstr ""
+
+msgid "Use the calculated price"
+msgstr ""
+
+msgid "Use the default"
+msgstr ""
+
+msgid "Use this page"
+msgstr ""
+
+msgid "Uses"
+msgstr ""
+
+msgid "VAT"
+msgstr ""
+
+msgid "VAT %"
+msgstr ""
+
+msgid "VAT % (empty = normal)"
+msgstr ""
+
+msgid "VAT exemption reason code"
+msgstr ""
+
+msgid "VAT invoiced"
+msgstr ""
+
+msgid "VAT name in InvoiceXpress"
+msgstr ""
+
+msgid "VAT of this extra on the invoice; leave empty to use the normal rate. 0% uses the exemption reason set in Invoicing."
+msgstr ""
+
+msgid "VAT region"
+msgstr ""
+
+msgid "VEHICLE RENTAL CONTRACT"
+msgstr ""
+
+msgid "VIN / chassis no."
+msgstr ""
+
+msgid "Valid until"
+msgstr ""
+
+msgid "Validity"
+msgstr ""
+
+msgid "Vehicle"
+msgstr ""
+
+msgid "Vehicle Categories"
+msgstr ""
+
+msgid "Vehicle Category"
+msgstr ""
+
+msgid "Vehicle area"
+msgstr ""
+
+msgid "Vehicle changed. The price was kept."
+msgstr ""
+
+msgid "Vehicle condition at pickup"
+msgstr ""
+
+msgid "Vehicle condition at return"
+msgstr ""
+
+msgid "Vehicle deleted."
+msgstr ""
+
+msgid "Vehicle documents"
+msgstr ""
+
+msgid "Vehicle name is required."
+msgstr ""
+
+msgid "Vehicle not found."
+msgstr ""
+
+msgid "Vehicle rental without driver"
+msgstr ""
+
+msgid "Vehicle replaced."
+msgstr ""
+
+msgid "Vehicle replacement"
+msgstr ""
+
+msgid "Vehicle replacements"
+msgstr ""
+
+msgid "Vehicle return"
+msgstr ""
+
+msgid "Vehicle returned"
+msgstr ""
+
+msgid "Vehicle status"
+msgstr ""
+
+msgid "Vehicle status, maintenance, repairs and damages"
+msgstr ""
+
+msgid "Vehicle tax (IUC)"
+msgstr ""
+
+msgid "Vehicle washed. Cleaning cost to record as an expense of this vehicle (leave empty if none):"
+msgstr ""
+
+msgid "Vehicles"
+msgstr ""
+
+msgid "Vehicles (none selected = all)"
+msgstr ""
+
+msgid "Vehicles in fleet"
+msgstr ""
+
+msgid "Vehicles in the fleet: %d"
+msgstr ""
+
+msgid "Vehicles wait for cleaning after collection"
+msgstr ""
+
+msgid "Vendus calculated %1$s and the booking total is %2$s. Check the document in Vendus."
+msgstr ""
+
+msgid "Vendus did not accept the API key."
+msgstr ""
+
+msgid "Vendus is not configured. Add the API key in Settings › Invoicing."
+msgstr ""
+
+msgid "Vendus issues test documents: no fiscal value and not sent to the tax authority. Turn it off before invoicing for real."
+msgstr ""
+
+msgid "Vendus needs the payment method of each invoice-receipt. Enter the payment method ID in Settings › Invoicing (Vendus › Settings › Payment types)."
+msgstr ""
+
+msgid "View full contract (PDF)"
+msgstr ""
+
+msgid "View only"
+msgstr ""
+
+msgid "Void"
+msgstr ""
+
+msgid "Waiting for the customer's signature"
+msgstr ""
+
+msgid "Warning: the stored content no longer matches what was signed."
+msgstr ""
+
+msgid "Washed"
+msgstr ""
+
+msgid "We sent you a confirmation email and will get back to you shortly."
+msgstr ""
+
+msgid "Webhook address"
+msgstr ""
+
+msgid "Webhook signing secret"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "What changes"
+msgstr ""
+
+msgid "What customers fill in when they book on your site. Name and email are always required. Details given here go to the customer record and the contract; documents already on file are never replaced from the site."
+msgstr ""
+
+msgid "What each profile can do"
+msgstr ""
+
+msgid "What happened"
+msgstr ""
+
+msgid "What was / will be done"
+msgstr ""
+
+msgid "Wheels / tyres"
+msgstr ""
+
+msgid "When a vehicle comes back with less fuel than it left with, each missing eighth is charged at this price and added to the invoice. Leave empty to not charge fuel."
+msgstr ""
+
+msgid "When enabled, your listed prices already include the default tax; otherwise it is added on top."
+msgstr ""
+
+msgid "Where booking notifications are sent. Leave empty to use the site admin email."
+msgstr ""
+
+msgid "Where your company charges VAT: PT (mainland), PT-MA (Madeira) or PT-AC (Azores)."
+msgstr ""
+
+msgid "White"
+msgstr ""
+
+msgid "Whole booking"
+msgstr ""
+
+msgid "With a secret key, the partner can check their bookings and commissions in real time from their own system. Customer names are reduced to initials."
+msgstr ""
+
+msgid "Year"
+msgstr ""
+
+msgid "Yearly archive"
+msgstr ""
+
+msgid "Yes, when the rental is completed"
+msgstr ""
+
+msgid "You are looking at demo data"
+msgstr ""
+
+msgid "You are using the free version of CrisConnect Car Rental. The Pro add-on brings everything a rent-a-car needs for the day-to-day:"
+msgstr ""
+
+msgid "You can only take unassigned tasks or release your own."
+msgstr ""
+
+msgid "You cannot change your own profile."
+msgstr ""
+
+msgid "You finish the connection (keys and options) in Settings › Invoicing."
+msgstr ""
+
+msgid "You will log in on the Moloni site and come back here."
+msgstr ""
+
+msgid "Your CrisConnect Car Rental Pro licence has expired. Everything keeps working for %d more days; after that the Pro modules become read-only (you can still see and download contracts, invoices and documents)."
+msgstr ""
+
+msgid "Your CrisConnect Car Rental Pro licence has expired. Existing records can still be viewed and downloaded; renew the licence to create or change them."
+msgstr ""
+
+msgid "Your CrisConnect Car Rental Pro licence has expired. The Pro modules are read-only: existing contracts, invoices and documents can be seen and downloaded, but nothing new can be created."
+msgstr ""
+
+msgid "Your booking #%1$d is confirmed — %2$s"
+msgstr ""
+
+msgid "Your booking #%1$d was cancelled — %2$s"
+msgstr ""
+
+msgid "Your booking is registered. If you completed the payment, you will get an email as soon as it is confirmed."
+msgstr ""
+
+msgid "Your booking request is registered, but it was not paid. We will contact you, or you can pay later."
+msgstr ""
+
+msgid "Your company"
+msgstr ""
+
+msgid "Your fleet"
+msgstr ""
+
+msgid "Your fleet is empty"
+msgstr ""
+
+msgid "Your own types, besides the standard ones. Removing a type keeps the expenses already recorded with it."
+msgstr ""
+
+msgid "Your signed rental contract %1$s — %2$s"
+msgstr ""
+
+msgid "at"
+msgstr ""
+
+msgid "cancelled"
+msgstr ""
+
+msgid "commissions"
+msgstr ""
+
+msgid "day"
+msgstr ""
+
+msgid "days"
+msgstr ""
+
+msgid "days rented"
+msgstr ""
+
+msgid "doors"
+msgstr ""
+
+msgid "driven"
+msgstr ""
+
+msgid "due at"
+msgstr ""
+
+msgid "e.g. Original contract extended at the customer's request."
+msgstr ""
+
+msgid "e.g. Thank you for choosing us!"
+msgstr ""
+
+msgid "expired on"
+msgstr ""
+
+msgid "expires on"
+msgstr ""
+
+msgid "files selected"
+msgstr ""
+
+msgid "full"
+msgstr ""
+
+msgid "gross"
+msgstr ""
+
+msgid "hours before"
+msgstr ""
+
+msgid "included"
+msgstr ""
+
+msgid "includes %1$s %2$s%%"
+msgstr ""
+
+msgid "issued"
+msgstr ""
+
+msgid "issued in"
+msgstr ""
+
+msgid "not sent (email error)"
+msgstr ""
+
+msgid "of the amount with VAT"
+msgstr ""
+
+msgid "of the amount without VAT"
+msgstr ""
+
+msgid "one-way"
+msgstr ""
+
+msgid "per booking"
+msgstr ""
+
+msgid "seats"
+msgstr ""
+
+msgid "session expired, connect again"
+msgstr ""
+
+msgid "signed electronically via secure link"
+msgstr ""
+
+msgid "signed on screen in person"
+msgstr ""
+
+msgid "unexpected answer"
+msgstr ""
+
+msgid "until"
+msgstr ""
+
+msgid "valid until"
+msgstr ""
+
+msgid "vehicle replaced during the rental (see the contract)"
+msgstr ""
+
+msgid "you"
+msgstr ""
+
+msgid "— No invoicing —"
+msgstr ""
+
+msgid "— Unassigned —"
+msgstr ""
+
+msgid "— no link —"
+msgstr ""
