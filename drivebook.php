@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       CrisConnect Car Rental Booking & Fleet
- * Plugin URI:        https://crisconnect.pt/loja/drivebook
+ * Plugin URI:        https://crisconnect.pt/loja/crisconnect-car-rental
  * Description:       Modern car rental management for WordPress — fleet, bookings without overbooking, pricing, a public booking form and customer emails.
- * Version:           0.2.44
+ * Version:           0.2.45
  * Requires at least: 6.2
  * Requires PHP:      8.2
  * Author:            CrisConnect
@@ -18,7 +18,7 @@ declare( strict_types=1 );
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DRIVEBOOK_VERSION', '0.2.44' );
+define( 'DRIVEBOOK_VERSION', '0.2.45' );
 define( 'DRIVEBOOK_FILE', __FILE__ );
 define( 'DRIVEBOOK_PATH', plugin_dir_path( __FILE__ ) );
 define( 'DRIVEBOOK_URL', plugin_dir_url( __FILE__ ) );

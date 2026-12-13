@@ -53,6 +53,8 @@ final class Plugin {
 		if ( is_admin() ) {
 			( new Admin\Menu() )->register_hooks();
 		}
+		// Plugins list: "Pro version" link next to Deactivate when the Pro add-on isn't installed.
+		add_filter( 'plugin_action_links_' . plugin_basename( DRIVEBOOK_FILE ), [ Admin\Menu::class, 'action_links' ] );
 
 		/**
 		 * Fires after DriveBook core is bootstrapped.

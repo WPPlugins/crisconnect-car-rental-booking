@@ -718,6 +718,9 @@ msgstr ""
 msgid "Contracts"
 msgstr ""
 
+msgid "Contracts, invoices and online payments"
+msgstr ""
+
 msgid "Convertible"
 msgstr ""
 
@@ -791,6 +794,9 @@ msgid "Credit note issued."
 msgstr ""
 
 msgid "CrisConnect Car Rental"
+msgstr ""
+
+msgid "CrisConnect Car Rental Pro adds signed contracts, certified invoices, Stripe payments, the deliveries board, reports and partners."
 msgstr ""
 
 msgid "CrisConnect Car Rental Pro licence"
@@ -1454,6 +1460,9 @@ msgid "Hi %1$s,\n\nYour rental is almost over. The vehicle is due back at:\n\n[[
 msgstr ""
 
 msgid "Hi,\n\nThis is how your customers will see the emails sent by CrisConnect Car Rental.\n\n[[details]]\n\n[[button]]\n\n%s"
+msgstr ""
+
+msgid "Hide"
 msgstr ""
 
 msgid "History"
@@ -2473,6 +2482,9 @@ msgstr ""
 msgid "Private document archive and damage reports with photos"
 msgstr ""
 
+msgid "Pro version"
+msgstr ""
+
 msgid "Profile"
 msgstr ""
 
@@ -2924,6 +2936,9 @@ msgid "Signed by the customer"
 msgstr ""
 
 msgid "Signed contract %s"
+msgstr ""
+
+msgid "Signed contract, invoice and online payment for this booking:"
 msgstr ""
 
 msgid "Signed electronically via secure link by %1$s on %2$s"

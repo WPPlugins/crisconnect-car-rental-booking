@@ -464,6 +464,7 @@
 					<label class="db-field db-field--full"><span>${esc(t.notes)}</span><textarea name="notes" rows="2">${esc(b.notes || '')}</textarea></label>
 					<div id="db-drivers-section" class="db-subsection"></div>
 					${b.id ? '<div id="db-booking-contract" class="db-subsection"></div><div id="db-booking-payments" class="db-subsection"></div><div id="db-booking-invoices" class="db-subsection"></div><div id="db-booking-damages" class="db-subsection"></div><div id="db-booking-docs" class="db-subsection"></div><div id="db-booking-emails" class="db-subsection"></div>' : ''}
+					${b.id && !cfg.pro ? `<p class="db-muted" style="margin:10px 0 0">${esc(t.proBookingHint)} <a href="${esc(cfg.proUrls.booking)}" target="_blank" rel="noopener">CrisConnect Car Rental Pro</a></p>` : ''}
 					<div class="db-modal-actions">
 						<button type="button" class="db-btn db-btn--ghost" data-close>${esc(t.cancel)}</button>
 						<button type="submit" class="db-btn">${esc(t.save)}</button>
@@ -1179,7 +1180,7 @@
 				<h3>CrisConnect Car Rental Pro</h3>
 				<p class="db-muted" style="margin:4px 0 14px">${esc(t.proIntro)}</p>
 				<ul class="db-pro-list">${items.map((k) => `<li>${esc(t[k])}</li>`).join('')}</ul>
-				<a class="db-btn" href="https://crisconnect.pt/loja/drivebook" target="_blank" rel="noopener">${esc(t.proLearnMore)}</a>
+				<a class="db-btn" href="${esc(cfg.proUrls.settings)}" target="_blank" rel="noopener">${esc(t.proLearnMore)}</a>
 			</div>`;
 	}
 
@@ -2169,7 +2170,14 @@
 						<span class="db-inline-actions" style="margin:0"><button type="button" class="db-btn db-btn--sm" data-refresh-demo>${esc(t.refreshDemo)}</button><button type="button" class="db-btn db-btn--ghost db-btn--sm" data-remove-demo>${esc(t.removeDemo)}</button></span>
 					</div>` : '';
 
-				$view.innerHTML = `${setupBanner}${demoBanner}
+				let proCardHidden = false;
+				try { proCardHidden = localStorage.getItem('dbProCardHidden') === '1'; } catch (e) { /* storage off */ }
+				const proCard = !cfg.pro && !proCardHidden ? `
+					<div class="db-setup-banner" data-pro-card>
+						<div><strong>${esc(t.proCardTitle)}</strong><br><span class="db-muted">${esc(t.proCardText)}</span></div>
+						<span class="db-inline-actions" style="margin:0"><a class="db-btn db-btn--sm" href="${esc(cfg.proUrls.dashboard)}" target="_blank" rel="noopener">${esc(t.proLearnMore)}</a><button type="button" class="db-btn db-btn--ghost db-btn--sm" data-pro-hide>${esc(t.proCardHide)}</button></span>
+					</div>` : '';
+				$view.innerHTML = `${setupBanner}${demoBanner}${proCard}
 					<div class="db-cards">
 						<a class="db-card" href="#/fleet"><span class="db-card-value">${s.vehicles}</span><span class="db-card-label">${esc(t.statVehicles)}</span></a>
 						<a class="db-card" href="#/fleet"><span class="db-card-value">${vehicles.length - off.length}</span><span class="db-card-label">${esc(t.statAvailableVehicles)}</span></a>
@@ -2195,6 +2203,8 @@
 						${attention}
 					</div>`;
 
+				const proHide = $view.querySelector('[data-pro-hide]');
+				if (proHide) proHide.addEventListener('click', () => { try { localStorage.setItem('dbProCardHidden', '1'); } catch (e) { /* storage off */ } $view.querySelector('[data-pro-card]').remove(); });
 				const removeDemo = $view.querySelector('[data-remove-demo]');
 				if (removeDemo) {
 					removeDemo.addEventListener('click', () => removeDemoData(() => views.dashboard.render()));

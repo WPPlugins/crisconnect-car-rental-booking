@@ -15,6 +15,22 @@ final class Menu {
 
 	private const HOOK = 'toplevel_page_drivebook';
 
+	/** Store page of CrisConnect Car Rental Pro. */
+	public const PRO_PAGE = 'https://crisconnect.pt/loja/crisconnect-car-rental';
+
+	/** Link to the Pro page marked with where in the plugin it was clicked (Google Analytics campaign). */
+	public static function pro_url( string $medium ): string {
+		return add_query_arg( [ 'utm_source' => 'plugin', 'utm_medium' => rawurlencode( $medium ), 'utm_campaign' => 'pro' ], self::PRO_PAGE );
+	}
+
+	/** @param string[] $links */
+	public static function action_links( array $links ): array {
+		if ( null === apply_filters( 'drivebook_admin_pro', null ) ) {
+			$links[] = '<a href="' . esc_url( self::pro_url( 'plugins' ) ) . '" target="_blank" rel="noopener" style="font-weight:600">' . esc_html__( 'Pro version', 'crisconnect-car-rental-booking' ) . '</a>';
+		}
+		return $links;
+	}
+
 	public function register_hooks(): void {
 		add_action( 'admin_menu', [ $this, 'register_menu' ] );
 		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_assets' ] );
@@ -71,6 +87,7 @@ final class Menu {
 				'features' => \DriveBook\Features::all(),
 				/** Licence details when the DriveBook Pro add-on is active (null otherwise). */
 				'pro'      => apply_filters( 'drivebook_admin_pro', null ),
+				'proUrls'  => [ 'settings' => self::pro_url( 'settings' ), 'dashboard' => self::pro_url( 'dashboard' ), 'booking' => self::pro_url( 'booking' ) ],
 				'userId'   => get_current_user_id(),
 				'language' => \DriveBook\I18n::language( get_locale() ),
 				'i18n'     => self::strings(),
@@ -744,6 +761,10 @@ final class Menu {
 			'proDocs' => __( 'Private document archive and damage reports with photos', 'crisconnect-car-rental-booking' ),
 			'proExtras' => __( 'Discount coupons and calendar sync (Google, Outlook, iPhone)', 'crisconnect-car-rental-booking' ),
 			'proLearnMore' => __( 'See CrisConnect Car Rental Pro', 'crisconnect-car-rental-booking' ),
+			'proCardTitle' => __( 'Contracts, invoices and online payments', 'crisconnect-car-rental-booking' ),
+			'proCardText'  => __( 'CrisConnect Car Rental Pro adds signed contracts, certified invoices, Stripe payments, the deliveries board, reports and partners.', 'crisconnect-car-rental-booking' ),
+			'proCardHide'  => __( 'Hide', 'crisconnect-car-rental-booking' ),
+			'proBookingHint' => __( 'Signed contract, invoice and online payment for this booking:', 'crisconnect-car-rental-booking' ),
 			'payments' => __( 'Payments', 'crisconnect-car-rental-booking' ),
 			'paidAmount' => __( 'Amount paid', 'crisconnect-car-rental-booking' ),
 			'balanceDue' => __( 'Balance due', 'crisconnect-car-rental-booking' ),

@@ -4,7 +4,7 @@ Tags: car rental, booking, fleet, rent a car, reservations
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 0.2.44
+Stable tag: 0.2.45
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,8 @@ Car rental management for WordPress: fleet, bookings without overbooking, pricin
 == Description ==
 
 CrisConnect Car Rental Booking & Fleet is a modern car rental (rent-a-car) plugin for WordPress. Manage your fleet, take bookings online with a real availability engine (no overbooking), set seasonal prices and run everything from a clean dedicated dashboard that also works on your phone.
+
+Need signed contracts, certified invoices and online payments? The [CrisConnect Car Rental Pro](https://crisconnect.pt/loja/crisconnect-car-rental?utm_source=wordpress.org&utm_medium=readme-top&utm_campaign=pro) add-on adds them on top of this free plugin.
 
 = A back office that does not feel like WordPress =
 
@@ -35,7 +37,7 @@ One menu entry opens a dedicated app: Dashboard, Fleet, Bookings, Customers, Cal
 
 = Pro add-on =
 
-A separate add-on, sold at [crisconnect.pt](https://crisconnect.pt/loja/drivebook), adds the modules a rental company needs for the day-to-day: digital contracts in PDF signed on screen or by link, invoicing through certified invoicing programs (InvoiceXpress, Moloni, Vendus, TOConline or your own), online payments with Stripe, the daily deliveries and collections board, maintenance and expenses, profit reports per vehicle, partners with commissions, team roles and permissions, a private document archive, damage reports, discount coupons and calendar sync.
+A separate add-on, sold at [crisconnect.pt](https://crisconnect.pt/loja/crisconnect-car-rental?utm_source=wordpress.org&utm_medium=readme&utm_campaign=pro), adds the modules a rental company needs for the day-to-day: digital contracts in PDF signed on screen or by link, invoicing through certified invoicing programs (InvoiceXpress, Moloni, Vendus, TOConline or your own), online payments with Stripe, the daily deliveries and collections board, maintenance and expenses, profit reports per vehicle, partners with commissions, team roles and permissions, a private document archive, damage reports, discount coupons and calendar sync.
 
 Everything listed under "What is included" is free and stays free. The free plugin does not contain locked features.
 
@@ -47,6 +49,10 @@ Everything listed under "What is included" is free and stays free. The free plug
 4. Add your vehicles, or load the demo data to explore first.
 
 == Frequently Asked Questions ==
+
+= What does the Pro add-on add? =
+
+Digital contracts signed on screen or by link, certified invoices through InvoiceXpress, Moloni, Vendus or TOConline, Stripe payments, the deliveries and collections board, maintenance and expenses, reports per vehicle, partners with commissions, team roles, a document archive, damage reports, coupons and calendar sync. Everything in the free plugin keeps working without it. See [CrisConnect Car Rental Pro](https://crisconnect.pt/loja/crisconnect-car-rental?utm_source=wordpress.org&utm_medium=faq&utm_campaign=pro).
 
 = Does it prevent overbooking? =
 
@@ -74,14 +80,23 @@ The free plugin does not send data anywhere. With the Pro add-on, and only when 
 
 == Screenshots ==
 
-1. Dashboard with fleet, bookings and alerts
-2. Fleet with photos, status and alerts
-3. Booking form with live availability and price
-4. Calendar timeline of the fleet
-5. Public booking form on the website
-6. Setup assistant
+1. Dashboard: fleet, bookings and what needs attention today
+2. Calendar timeline of the fleet
+3. Bookings list with search and filters
+4. Booking window with live availability and price
+5. Fleet with plates, categories and daily rates
+6. Seasons, price types and duration discounts
+7. Locations, fees between locations and out-of-hours fee
+8. Extras with photos, prices and limits
+9. Public booking form on your website, with the available vehicles
+10. Booking form settings: customer fields, terms and button colour
 
 == Changelog ==
+
+= 0.2.45 =
+* Plugins list: "Pro version" link; Dashboard card about the Pro add-on (can be hidden); booking window shows where contracts, invoices and online payments come from.
+* Links to the Pro page use the new store address.
+* New screenshots.
 
 = 0.2.44 =
 * Settings → Booking form → "Button colour": the colour of the buttons and highlights of the public booking form.
